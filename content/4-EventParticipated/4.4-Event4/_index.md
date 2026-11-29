@@ -10,7 +10,7 @@ pre: " <b> 4.4. </b> "
 
 ### Event Information
 
-- **Date**: Saturday, November 14, 2024
+- **Date**: Saturday, November 14, 2026
 - **Location**: 26th Floor, Bitexco Financial Tower, Ho Chi Minh City
 - **Organizers**: FPT in collaboration with AWS First Cloud Journey
 - **Format**: A workshop consisting of two main parts: transitioning AI from prototype to production, and exploring case studies

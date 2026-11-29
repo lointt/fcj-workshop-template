@@ -10,7 +10,7 @@ pre: " <b> 4.4. </b> "
 
 ### Thông Tin Sự Kiện
 
-- **Thời gian**: Thứ Bảy, 14/11/2024
+- **Thời gian**: Thứ Bảy, 14/11/2026
 - **Địa điểm**: Tầng 26, Bitexco Financial Tower, TP. Hồ Chí Minh
 - **Đơn vị tổ chức**: FPT kết hợp AWS First Cloud Journey
 - **Hình thức**: Workshop gồm hai phần chính: đưa AI từ prototype lên production, và các case study
