@@ -9,7 +9,7 @@ pre: " <b> 4. </b> "
 During my internship at First Cloud AI Journey, I participated in four events. Each event provided practical knowledge about AWS, enterprise AI, cloud security, and real-world architectures.
 
 ### [Event 1 - The Thinking Behind Building The Bot](4.1-event1/)
-&emsp;**Time:** Saturday, 26/09/2024, 09:00 – 12:00  
+&emsp;**Time:** Saturday, 26/09/2026, 09:00 – 12:00  
 &emsp;**Location:** 26F, Bitexco Financial Tower, Ho Chi Minh City  
 &emsp;**Role:** Attendee  
 &emsp;**Description:** Talkshow co-organized by CMC Global and AWS First Cloud Journey, combined with a Buildathon kickoff and mock interview session. Focused on the engineering mindset behind building enterprise bots beyond simply calling an LLM API.

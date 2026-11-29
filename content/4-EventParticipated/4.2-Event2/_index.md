@@ -10,7 +10,7 @@ pre: " <b> 4.2. </b> "
 
 ### Event Information
 
-- **Time**: Tuesday, September 26, 2024
+- **Time**: Tuesday, 29/09/2026
 - **Location**: 26F, Bitexco Financial Tower, Ho Chi Minh City
 - **Organizers**: AWS Viet Nam
 

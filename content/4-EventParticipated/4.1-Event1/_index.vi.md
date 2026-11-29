@@ -10,7 +10,7 @@ pre: " <b> 4.1. </b> "
 
 ### Thông Tin Sự Kiện
 
-- **Thời gian**: Thứ Năm, 26/09/2024, 09:00 – 12:00
+- **Thời gian**: Thứ Bảy, 26/09/2024, 09:00 – 12:00
 - **Địa điểm**: Tầng 26, Bitexco Financial Tower, TP. Hồ Chí Minh
 - **Đơn vị tổ chức**: CMC Global phối hợp cùng AWS First Cloud Journey
 - **Hình thức**: Talkshow trực tiếp, kết hợp khởi động Buildathon và phiên phỏng vấn thử

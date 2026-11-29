@@ -10,7 +10,7 @@ pre: " <b> 4.1. </b> "
 
 ### Event Information
 
-- **Time**: Thursday, September 26, 2024, 09:00 – 12:00
+- **Time**: Saturday, 26/09/2026, 09:00 – 12:00
 - **Location**: 26F, Bitexco Financial Tower, Ho Chi Minh City
 - **Organizers**: CMC Global in cooperation with AWS First Cloud Journey
 - **Format**: In-person talkshow, combined with a Buildathon kickoff and a mock interview session

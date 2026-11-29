@@ -9,7 +9,7 @@ pre: " <b> 4. </b> "
 Trong quá trình thực tập tại First Cloud AI Journey, tôi đã tham gia 4 sự kiện. Mỗi buổi đều mang lại kiến thức thực tế về AWS, AI doanh nghiệp, bảo mật đám mây và các kiến trúc triển khai ngoài thực tế.
 
 ### [Event 1 - The Thinking Behind Building The Bot](4.1-event1/)
-&emsp;**Thời gian:** Thứ Bảy, 26/09/2024, 09:00 – 12:00  
+&emsp;**Thời gian:** Thứ Bảy, 26/09/2026, 09:00 – 12:00  
 &emsp;**Địa điểm:** Tầng 26, Bitexco Financial Tower, TP. Hồ Chí Minh  
 &emsp;**Vai trò:** Người tham dự  
 &emsp;**Nội dung:** Talkshow do CMC Global phối hợp cùng AWS First Cloud Journey tổ chức, kết hợp khởi động Buildathon và phiên phỏng vấn thử. Tập trung vào tư duy xây dựng bot doanh nghiệp vượt xa việc chỉ gọi API của một mô hình ngôn ngữ lớn.

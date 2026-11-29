@@ -10,7 +10,7 @@ pre: " <b> 4.2. </b> "
 
 ### Thông Tin Sự Kiện
 
-- **Thời gian**: Thứ ba, 29/09/2024
+- **Thời gian**: Thứ ba, 29/09/2026
 - **Địa điểm**: Tầng 26, Bitexco Financial Tower, TP. Hồ Chí Minh
 - **Đơn vị tổ chức**: AWS Viet Nam
 
